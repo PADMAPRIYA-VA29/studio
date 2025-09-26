@@ -42,7 +42,7 @@ export function HistoryTable({ calculations }: HistoryTableProps) {
           {calculations.map((calc) => (
             <TableRow key={calc.id}>
               <TableCell className="font-medium">
-                {calc.timestamp.toLocaleDateString()}
+                {calc.timestamp.toLocaleDateString("en-GB")}
               </TableCell>
               <TableCell className="text-right">
                 {formatCurrency(calc.principal)}
